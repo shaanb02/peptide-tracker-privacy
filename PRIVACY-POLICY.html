@@ -17,7 +17,7 @@
 </head>
 <body>
   <h1>Privacy Policy — Pepline</h1>
-  <p class="updated">Last updated: September 24, 2026</p>
+  <p class="updated">Last updated: December 29, 2026</p>
 
   <div class="card">
     <strong>Short version:</strong> Pepline stores everything you enter — your peptide list,
@@ -42,17 +42,19 @@
   entirely by iOS. This feature is off by default.</p>
 
   <h2>Apple Health</h2>
-  <p>If you choose to turn on Apple Health sync in Settings, the app can read and write your weight entries
-  using Apple's HealthKit framework, so your logged weight stays consistent between the app and the Health
-  app. This happens directly on your device through Apple's framework — it does not pass through any server
-  we operate, and we never see this data. This feature is off by default and can be turned off at any time.</p>
+  <p>If you choose to turn on Apple Health sync in Settings, the app can save the weight you log to Apple
+  Health, using Apple's HealthKit framework. It does not read your Health data. This happens directly on
+  your device. It does not pass through any server we operate, and we never see this data. This feature is
+  off by default and can be turned off at any time.</p>
 
   <h2>Calendar</h2>
   <p>If you choose to turn on Calendar sync in Settings, the app requests write-only access to your
   Calendar app to add events for the dose and photo reminders you've scheduled inside the app. This uses
-  Apple's Calendar framework directly on your device — it does not pass through any server we operate.
-  With write-only access, the app can add events it creates but cannot read your existing calendar. This
-  feature is off by default; turning it off removes the events it created.</p>
+  Apple's Calendar framework directly on your device. It does not pass through any server we operate.
+  With write-only access, the app can add events but cannot read your existing calendar. This feature is
+  off by default. Turning it off asks iOS to remove the events the app created. If some stay, you can
+  delete them in the Calendar app: they are named "Take ..." or "Weekly photo: ..." and say "Added by
+  Pepline".</p>
 
   <h2>Notifications</h2>
   <p>The app can send local reminders for doses and progress photos. These are generated and delivered
